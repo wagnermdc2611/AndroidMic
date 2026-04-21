@@ -99,11 +99,11 @@ uninstall-service.bat
 
 ### Passo 4: Instalar App Android
 
-1. Abra o projeto `Android/` no Android Studio
-2. Faça Build → Build APK
-3. Instale o APK no celular
-4. Abra o app e digite o IP do PC
-5. Toque **INICIAR**
+1. Baixe o último **APK** na seção [Releases](https://github.com/wagnermdc2611/AndroidMic/releases) deste repositório.
+2. Instale o APK no seu celular (pode ser necessário autorizar apps de fontes desconhecidas).
+3. Abra o app, dê as permissões de gravação/microfone.
+4. Digite o IP do servidor Windows que você anotou.
+5. Toque em **INICIAR**.
 
 ### Passo 5: Configurar Apps (Discord, Zoom, etc.)
 
