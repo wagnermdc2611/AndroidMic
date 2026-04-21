@@ -1,0 +1,15 @@
+{
+  "name": "androidmic-server",
+  "version": "1.0.0",
+  "description": "AndroidMic Windows Server - Recebe áudio do Android via Wi-Fi e envia para VB-Cable",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --verbose"
+  },
+  "dependencies": {
+    "systray2": "^2.1.4"
+  },
+  "author": "AndroidMic Auto",
+  "license": "GPL-3.0"
+}

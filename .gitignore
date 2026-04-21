@@ -1,0 +1,42 @@
+# Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/Android/build
+/Android/app/build
+/Android/.gradle
+/Android/.idea
+/Android/local.properties
+captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android specific
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+
+# Windows Client (Node.js)
+/WindowsClient/node_modules
+/WindowsClient/npm-debug.log
+/WindowsClient/debug_audio_sample.raw
+
+# Heavy unused folders
+/android-sdk/
+
+# OS Files
+Thumbs.db
+.DS_Store
